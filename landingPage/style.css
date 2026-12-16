@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=Figtree:wght@400;600&display=swap');
+:root{--green:#123c2f;--mist:#eef3ef;--gold:#f2b134;--ink:#14241e}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Figtree,Arial,sans-serif;background:var(--mist);color:var(--ink);line-height:1.5}
+h1,h2,h3,.logo,.bag b{font-family:'Bricolage Grotesque',Arial,sans-serif;line-height:1.1}
+a{color:inherit}
+.hero{background:var(--green);color:#fff;padding:24px max(24px,calc(50% - 500px)) 56px}
+nav{display:flex;justify-content:space-between;align-items:center}
+nav a{text-decoration:none;margin-left:18px}
+nav .logo{font-size:28px;margin:0}
+.intro{display:flex;justify-content:space-between;align-items:center;gap:40px;margin-top:56px}
+h1{font-size:clamp(34px,5vw,54px);max-width:13em;margin-bottom:18px}
+.intro p{max-width:30em;font-size:18px;margin-bottom:28px}
+.btn{display:inline-block;background:var(--gold);color:var(--ink);padding:13px 22px;border-radius:8px;font-weight:600;text-decoration:none}
+.bag{flex:none;width:200px;height:270px;background:var(--gold);color:var(--ink);border-radius:8px 8px 22px 22px;border-top:22px solid #c98f1f;display:flex;flex-direction:column;align-items:center;justify-content:space-around;padding:20px;transform:rotate(4deg)}
+.bag b{font-size:40px}
+.bag i,article i{width:54px;height:72px;border-radius:50%;background:linear-gradient(100deg,transparent 45%,#ffffff99 48% 53%,transparent 56%) var(--bean,#3b2014)}
+section{max-width:1000px;margin:auto;padding:40px 24px 0;text-align:center}
+h2{font-size:28px;margin-bottom:20px;color:var(--green)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+article{background:#fff;border-radius:14px;padding:24px}
+article i{display:block;width:36px;height:48px;margin:0 auto 12px}
+footer{text-align:center;padding:40px 16px 24px;color:#52645c}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+@media(max-width:640px){.bag{display:none}nav a{margin-left:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
